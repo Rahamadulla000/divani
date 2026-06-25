@@ -10,7 +10,7 @@ export default function BrandStory() {
       backdropFilter: 'blur(10px)'
     }}>
       <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-        <span style={{ color: '#F3A847', letterSpacing: '0.3em', fontSize: '0.8rem', uppercase: 'true', fontWeight: 'bold' }}>
+        <span style={{ color: '#F3A847', letterSpacing: '0.3em', fontSize: '0.8rem',  fontWeight: 'bold' }}>
           — OUR TIMELESS LEGACY —
         </span>
         <h2 className="font-playfair" style={{ fontSize: '2.8rem', color: '#FFFDF9', marginTop: '1rem', marginBottom: '1.5rem', lineHeight: '1.3' }}>
