@@ -1,13 +1,24 @@
 export default function FeaturedGallery() {
   return (
-    <section style={{ paddingBlock: '5rem' }}>
+    <section style={{ paddingBlock: '6rem', position: 'relative' }}>
+      <div style={{
+        position: 'absolute',
+        top: '10%',
+        left: '5%',
+        width: '180px',
+        height: '180px',
+        borderRadius: '50%',
+        background: 'rgba(243, 168, 71, 0.1)',
+        filter: 'blur(60px)',
+        pointerEvents: 'none'
+      }} />
       <div style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
-        gap: '4rem',
+        gridTemplateColumns: '1.2fr 0.8fr',
+        gap: '3rem',
         alignItems: 'center'
       }}>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
           <span style={{ color: '#F3A847', fontWeight: '700', letterSpacing: '0.2em', fontSize: '0.85rem', textTransform: 'uppercase' }}>
             Tactile Artistry
           </span>
@@ -19,7 +30,7 @@ export default function FeaturedGallery() {
           </p>
         </div>
         
-        {/* Premium Women Fabric Display Image Container */}
+        
         <div style={{
           aspectRatio: '4/5',
           maxHeight: '550px',
@@ -38,7 +49,7 @@ export default function FeaturedGallery() {
               objectFit: 'cover',
             }}
           />
-          {/* Subtle Color Overlay Layer */}
+          
           <div style={{
             position: 'absolute',
             inset: 0,
